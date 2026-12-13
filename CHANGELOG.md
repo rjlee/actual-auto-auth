@@ -1,3 +1,10 @@
+## [1.0.11](https://github.com/rjlee/actual-auto-auth/compare/v1.0.10...v1.0.11) (2026-12-13)
+
+
+### Bug Fixes
+
+* **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([d29fa6b](https://github.com/rjlee/actual-auto-auth/commit/d29fa6b251f446930246f1364c5f01ad3852ab78))
+
 ## [1.0.10](https://github.com/rjlee/actual-auto-auth/compare/v1.0.9...v1.0.10) (2025-11-08)
 
 
