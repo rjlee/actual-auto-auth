@@ -48,18 +48,18 @@ Published images live at `ghcr.io/rjlee/actual-auto-auth:<tag>` (see [Image tags
 
 - `.env` – primary configuration, copy from `.env.example`.
 
-| Setting                          | Description                                                                | Default                   |
+| Setting | Description | Default |
 | -------------------------------- | -------------------------------------------------------------------------- | ------------------------- | ------------- | ----- |
-| `ACTUAL_PASSWORD`                | Shared password required to authenticate                                   | _required_                |
-| `SESSION_SECRET`                 | Optional override for signing cookie HMAC                                  | derived from password     |
-| `AUTH_COOKIE_NAME`               | Cookie name used to persist the session                                    | `actual-auth`             |
-| `AUTH_APP_NAME`                  | Default text shown on the login screen                                     | `Actual Service`          |
-| `PORT`                           | Listen port                                                                | `4000`                    |
-| `STACK_HOME_TITLE`               | Heading used on the authenticated home page (`/`)                          | `Actual Automation Stack` |
-| `STACK_NAV_LINKS`                | Extra links for the home page, format `Label                               | /path;Another             | https://host` | unset |
-| `STACK_INCLUDE_DEFAULT_LINKS`    | Set to `false` to remove the built-in dashboard/categorise entries         | `true`                    |
-| `STACK_INCLUDE_CATEGORISE_LINK`  | Set to `false` if categorise is disabled but you still want other defaults | `true`                    |
-| `STACK_LINK_*` / `STACK_LABEL_*` | Automatically discovered link targets and titles (see below)               | unset                     |
+| `ACTUAL_PASSWORD` | Shared password required to authenticate | _required_ |
+| `SESSION_SECRET` | Optional override for signing cookie HMAC | derived from password |
+| `AUTH_COOKIE_NAME` | Cookie name used to persist the session | `actual-auth` |
+| `AUTH_APP_NAME` | Default text shown on the login screen | `Actual Service` |
+| `PORT` | Listen port | `4000` |
+| `STACK_HOME_TITLE` | Heading used on the authenticated home page (`/`) | `Actual Automation Stack` |
+| `STACK_NAV_LINKS` | Extra links for the home page, format `Label                               | /path;Another             | https://host` | unset |
+| `STACK_INCLUDE_DEFAULT_LINKS` | Set to `false` to remove the built-in dashboard/categorise entries | `true` |
+| `STACK_INCLUDE_CATEGORISE_LINK` | Set to `false` if categorise is disabled but you still want other defaults | `true` |
+| `STACK_LINK_*` / `STACK_LABEL_*` | Automatically discovered link targets and titles (see below) | unset |
 
 ## Usage
 
